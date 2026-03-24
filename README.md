@@ -1,5 +1,9 @@
 # AI 驱动的股票智能分析与模拟交易平台
 
+## 主文档
+
+- 完整安装与联调文档：[INSTALL_FULL_STACK_FROM_SCRATCH.md](INSTALL_FULL_STACK_FROM_SCRATCH.md)
+
 ## 仓库入口
 
 - Frontend: [https://github.com/HOAONI/Frontend_stock](https://github.com/HOAONI/Frontend_stock)
@@ -65,9 +69,10 @@
 如果你希望了解或运行完整项目，建议按下面顺序开始：
 
 1. 进入上面的三个独立仓库地址，分别阅读各自的 `README.md`。
-2. 优先准备 `Backend_stock` 和 `Agent_stock` 的运行环境与环境变量。
-3. 完成后再启动 `Frontend_stock`，联调整套系统。
-4. 若需要完整三服务联调，请参考 `Backend_stock` 与现有项目文档中的统一启动说明。
+2. 如果你的目标是在一台空白机器上把 3 个仓库完整跑起来，优先查看上面的主安装文档 `INSTALL_FULL_STACK_FROM_SCRATCH.md`。
+3. 优先准备 `Backend_stock` 和 `Agent_stock` 的运行环境与环境变量。
+4. 完成后再启动 `Frontend_stock`，联调整套系统。
+5. 若你本地另有额外的聚合工作区脚本，再参考对应的统一启动说明；只 clone GitHub 仓库时请按上述安装文档手动启动。
 
 ## 适用场景
 
